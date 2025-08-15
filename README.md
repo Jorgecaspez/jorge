@@ -1,0 +1,2 @@
+# jorge
+proyecto somatotipo final 
